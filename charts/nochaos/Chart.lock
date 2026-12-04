@@ -4,9 +4,9 @@ dependencies:
   version: 0.1.7
 - name: nochaos-stores
   repository: file://../nochaos-stores
-  version: 0.1.2
+  version: 0.1.3
 - name: nochaos-stream
   repository: file://../nochaos-stream
   version: 0.2.1
-digest: sha256:8659a02803b411716c322b40f51b7324557692f9350303cb78538713c0602fa2
-generated: "2026-12-04T11:09:24.194033993-03:00"
+digest: sha256:3f377c549da1af035aabb348cdbdc60503bd9cb30324cdf0881d97728676011e
+generated: "2026-12-04T11:47:46.099287469-03:00"

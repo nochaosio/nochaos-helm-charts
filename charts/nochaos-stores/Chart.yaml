@@ -2,7 +2,7 @@ apiVersion: v2
 name: nochaos-stores
 description: The fixed stores of a nochaos community installation (VictoriaMetrics, VictoriaLogs, VictoriaTraces, ClickHouse, Grafana and Jaeger UI)
 type: application
-version: 0.1.2
+version: 0.1.3
 appVersion: "0.0.2"
 home: https://github.com/nochaosio/nochaos
 sources:
