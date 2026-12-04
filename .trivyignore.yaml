@@ -17,4 +17,15 @@ misconfigurations:
       - charts/nochaos-stores/templates/victoria.yaml
       - charts/nochaos-stream/templates/flink.yaml
       - charts/nochaos-stream/templates/kafka.yaml
+      # The same templates, as the umbrella chart renders them (file:// subcharts).
+      - charts/nochaos/charts/platform/templates/garage.yaml
+      - charts/nochaos/charts/platform/templates/mailpit.yaml
+      - charts/nochaos/charts/platform/templates/postgres.yaml
+      - charts/nochaos/charts/platform/templates/redis.yaml
+      - charts/nochaos/charts/stores/templates/events.yaml
+      - charts/nochaos/charts/stores/templates/grafana.yaml
+      - charts/nochaos/charts/stores/templates/jaeger.yaml
+      - charts/nochaos/charts/stores/templates/victoria.yaml
+      - charts/nochaos/charts/stream/templates/flink.yaml
+      - charts/nochaos/charts/stream/templates/kafka.yaml
     statement: third-party stores write inside their images; non-root, restricted Pod Security, no capabilities

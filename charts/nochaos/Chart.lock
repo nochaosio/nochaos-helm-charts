@@ -7,6 +7,6 @@ dependencies:
   version: 0.1.2
 - name: nochaos-stream
   repository: file://../nochaos-stream
-  version: 0.2.0
-digest: sha256:31fa0d0ccd5142ed8c7692aa24db2ce9e72867070eca9c3cb48d094f9ffc9913
-generated: "2026-12-04T11:06:07.087581254-03:00"
+  version: 0.2.1
+digest: sha256:8659a02803b411716c322b40f51b7324557692f9350303cb78538713c0602fa2
+generated: "2026-12-04T11:09:24.194033993-03:00"

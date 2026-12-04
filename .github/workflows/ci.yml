@@ -36,7 +36,7 @@ jobs:
       - name: ct lint
         run: ct lint --config ci/ct.yaml --all
       - name: Trivy on the charts
-        run: trivy config --quiet --severity HIGH,CRITICAL --exit-code 1 --ignorefile .trivyignore.yaml charts
+        run: trivy config --quiet --severity HIGH,CRITICAL --exit-code 1 --ignorefile .trivyignore.yaml .
 
   install:
     needs: check
