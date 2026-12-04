@@ -1,0 +1,27 @@
+name: Follow nochaos releases
+
+# When nochaos publishes a release, open a pull request that moves every
+# chart's appVersion to it and bumps each chart's patch version. The
+# release notes of nochaos say what changed; CI here tests the charts.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      - name: Bump to the latest nochaos release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: scripts/follow-nochaos.sh

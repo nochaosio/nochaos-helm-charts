@@ -1,0 +1,20 @@
+misconfigurations:
+  # The third-party stores and tools (PostgreSQL, Redis, Garage, Mailpit,
+  # ClickHouse, Grafana, Jaeger UI's asset step, VictoriaMetrics,
+  # VictoriaLogs, VictoriaTraces, Kafka, Flink) write inside their images
+  # (pid files, temporary files, plugins). They run non-root under the Pod
+  # Security restricted profile, every capability dropped. The nochaos
+  # workloads (Go services, portal, pipeline, flagd) are read-only.
+  - id: KSV-0014
+    paths:
+      - charts/nochaos-platform/templates/garage.yaml
+      - charts/nochaos-platform/templates/mailpit.yaml
+      - charts/nochaos-platform/templates/postgres.yaml
+      - charts/nochaos-platform/templates/redis.yaml
+      - charts/nochaos-stores/templates/events.yaml
+      - charts/nochaos-stores/templates/grafana.yaml
+      - charts/nochaos-stores/templates/jaeger.yaml
+      - charts/nochaos-stores/templates/victoria.yaml
+      - charts/nochaos-stream/templates/flink.yaml
+      - charts/nochaos-stream/templates/kafka.yaml
+    statement: third-party stores write inside their images; non-root, restricted Pod Security, no capabilities

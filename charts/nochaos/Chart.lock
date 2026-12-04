@@ -1,0 +1,12 @@
+dependencies:
+- name: nochaos-platform
+  repository: file://../nochaos-platform
+  version: 0.1.7
+- name: nochaos-stores
+  repository: file://../nochaos-stores
+  version: 0.1.2
+- name: nochaos-stream
+  repository: file://../nochaos-stream
+  version: 0.2.0
+digest: sha256:31fa0d0ccd5142ed8c7692aa24db2ce9e72867070eca9c3cb48d094f9ffc9913
+generated: "2026-12-04T11:06:07.087581254-03:00"
