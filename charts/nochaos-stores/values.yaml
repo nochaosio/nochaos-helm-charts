@@ -74,7 +74,7 @@ events:
 # Grafana behind the platform's auth proxy (no login form of its own).
 grafana:
   enabled: true
-  image: {repository: grafana/grafana, tag: 13.2.5}
+  image: {repository: grafana/grafana, tag: 13.3.2}
   # Installed on start (needs egress to grafana.com). Set to [] with an image
   # that already carries them.
   plugins: [victoriametrics-logs-datasource, grafana-clickhouse-datasource]
