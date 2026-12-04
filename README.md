@@ -45,7 +45,7 @@ publishes every version GHCR does not have yet.
 ## Develop
 
 ```sh
-mise install
+mise install                           # helm, trivy; ct: https://github.com/helm/chart-testing
 scripts/check.sh                       # lint and render every chart with its ci/ values
 ct lint --config ci/ct.yaml --all      # what CI runs on a pull request
 ```

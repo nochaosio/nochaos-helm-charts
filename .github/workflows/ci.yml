@@ -28,7 +28,9 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
-      - run: python3 -m pip install -q pyyaml yamale yamllint
+      - run: python3 -m pip install -q pyyaml
+      # ct with its schema and lint configs (and their Python tools).
+      - uses: helm/chart-testing-action@720270857a28afd41e2426521a7801db09e9b510 # v2.9.0
       - name: Every chart linted and rendered with its ci/ values
         run: scripts/check.sh
       - name: ct lint
@@ -47,6 +49,7 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+      - uses: helm/chart-testing-action@720270857a28afd41e2426521a7801db09e9b510 # v2.9.0
       - uses: helm/kind-action@ea822c7bf1874f08e5a491df991c228edffc3376 # v1.15.2
       - name: ct install
         run: ct install --config ci/ct-install.yaml --all
